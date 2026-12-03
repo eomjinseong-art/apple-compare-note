@@ -26,6 +26,17 @@ export const SISTER_SITES = [
   { label: "나두 허브", url: "https://tinalinkeom.vercel.app" },
 ] as const;
 
+/** 나두 유튜브 신호등 — own-site cross promo. Tech site, so AI is primary and IT is secondary. */
+export const YOUTUBE_TRAFFIC = {
+  tagline: "유튜브, 보기 전에 신호등부터 — AI가 볼만한 영상만 골라줘요",
+  primary: { label: "🚦 AI툴 유튜브 신호등", url: "https://nadoo-traffic-ai.vercel.app" },
+  secondary: { label: "IT리뷰 신호등", url: "https://nadoo-traffic-it.vercel.app" },
+  chips: [
+    { label: "부동산", url: "https://nadoo-traffic-realestate.vercel.app" },
+    { label: "코인", url: "https://nadoo-traffic-coin.vercel.app" },
+  ],
+} as const;
+
 export function sisterUrl(url: string, medium = "footer") {
   const u = new URL("/", url);
   u.searchParams.set("utm_source", "apple-compare-note");
